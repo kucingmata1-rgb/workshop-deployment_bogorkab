@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "installCommand": "cd Diskominfo-Bogor_Software-Development-Workshop_Digitalisasi-Pelayanan-Publik && npm install",
+  "buildCommand": "cd Diskominfo-Bogor_Software-Development-Workshop_Digitalisasi-Pelayanan-Publik && npm run vercel-build"
+}
+
+
